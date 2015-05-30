@@ -1,6 +1,6 @@
 a Noobs-Guide 
 
-This beginers guide is intended for users that come from an Arduino Uno and want to use an esp8266 via USB-RS232 adapter with their Arduino IDE as an Uno _replacement_. It does _**not**_ cover topics connecting an Uno with an esp8266.
+This beginners guide is intended for users that come from an Arduino Uno and want to use an esp8266 via USB-RS232 adapter with their Arduino IDE as an Uno _replacement_. It does _**not**_ cover topics connecting an Uno with an esp8266.
 
 **Hardware**
 * follow this for connection to PC/MAC  
