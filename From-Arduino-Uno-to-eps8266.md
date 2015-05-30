@@ -1,14 +1,14 @@
 a Noobs-Guide 
 
-This guide is intended for users that come from an Arduino Uno and want to use an esp8266 via USB-RS232 adapter with their Arduino IDE. It does _**not**_ cover topics connecting an Uno with an esp8266.
+This bigginers guide is intended for users that come from an Arduino Uno and want to use an esp8266 via USB-RS232 adapter with their Arduino IDE as an Uno _replacement_. It does _**not**_ cover topics connecting an Uno with an esp8266.
 
-Hardware
+**Hardware**
 * follow this for connection to PC/MAC  
 https://github.com/esp8266/Arduino#minimal-hardware-setup-for-bootloading-and-usage
 
 * you will need an external power supply 3.3 V
-
-
+* esp8266 is 3.3 V. 5 V kills it. Most of the time without smoke.
+* ADC maximum is 1 V.
 
 
 
